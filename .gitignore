@@ -1,0 +1,44 @@
+# Model weights & checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.engine
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Large datasets & raw full-image dumps (keep curated stage1/results/ tracked)
+datasets/
+data/
+test_img/
+MSRS-train/
+TNO/
+RoadScene/
+M3FD/
+FMB/
+LLVIP*/
+outputs/
+runs/
+fused_full/
+eval_outputs/
+
+# Python / IDE / OS
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

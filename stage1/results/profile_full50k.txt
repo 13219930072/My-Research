@@ -1,0 +1,10 @@
+dspf_df_v4 (dim=32) Total Params: 4,993,081 (4.9931M)
+  deg_enc: 51,773 (0.0518M)
+  sem_enc: 655,832 (0.6558M)
+  rectifier: 174,640 (0.1746M)
+  detail_branch: 53,952 (0.0540M)
+  base_branch: 35,968 (0.0360M)
+MACs 128x128 (exact thop, zero hidden blackbox): 8.6423G
+Latency 128x128: mean=27.92ms, FPS=35.81, peak_alloc=100.8MB, act=64.8MB, F_D_shape=(1, 64, 128, 128)
+Latency 640x480: mean=154.37ms, FPS=6.48, peak_alloc=1412.3MB, act=1218.1MB, F_D_shape=(1, 64, 640, 480)
+Gradient check OK! detail_branch grad norm = 0.4388
